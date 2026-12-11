@@ -2,7 +2,7 @@
 
 ## General Information
 
-This project is a fully 3D-printed **capacitive soft linear actuator**. The device consists of a capacitor formed by two insulated, interlocked conductive combs, held apart at a defined separation by an elastomeric spring.
+This project is a fully 3D-printed **capacitive soft linear actuator**. The device consists of a capacitor formed by two insulated, interlocked conductive combs, held apart by an elastomeric spring.
 
 When a high voltage is applied across the device, the charged combs attract each other, causing the actuator to contract. When the voltage is removed, the elastomeric spring returns the device to its original position.
 
